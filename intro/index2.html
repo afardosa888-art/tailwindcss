@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TailwindCSS Learning Page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="font-sans bg-gray-100 text-gray-800">
+    <!-- HEADER -->
+    <header class="bg-blue-600 text-white p-4 shadow-lg">
+      <div class="container mx-auto flex items-center justify-between">
+        <h1 class="text-3xl font-bold">My Learning Site</h1>
+
+        <nav class="space-x-4 hidden md:block">
+          <a href="#" class="hover:underline">Home</a>
+          <a href="#" class="hover:underline">Courses</a>
+          <a href="#" class="hover:underline">Contact</a>
+        </nav>
+
+        <button
+          class="md:hidden bg-white text-blue-600 px-8 py-5 rounded-md shadow"
+        >
+          Menu
+        </button>
+        <button class="bg-gray-700 px-4 rounded-lg font-semibold text-shadow-lg">SignUp</button>
+      </div>
+    </header>
+
+    <!-- MAIN BODY -->
+    <main class="bg-green-200 py-10">
+      <div class="container mx-auto px-8 grid md:grid-cols-3 gap-6">
+        <!-- Card 1 -->
+        <div
+          class="bg-white p-6 rounded-lg shadow hover:shadow-xl transition duration-300"
+        >
+          <h2 class="text-xl font-semibold mb-2">Flexbox Utilities</h2>
+          <p class="text-gray-600 mb-4">
+            Learn how to use flex, justify-center, items-center, gap, and more.
+          </p>
+          <button
+            class="bg-green-600 text-white px-4 py-2 rounded hover:bg-green-700"
+          >
+            Learn More
+          </button>
+        </div>
+
+        <!-- Card 2 -->
+        <div
+          class="bg-white p-6 rounded-lg shadow hover:shadow-xl transition duration-300"
+        >
+          <h2 class="text-xl font-semibold mb-2">Spacing Utilities</h2>
+          <p class="text-gray-600 mb-4">
+            Master margin (m-), padding (p-), width (w-), and height (h-).
+          </p>
+          <button
+            class="bg-green-600 text-white px-4 py-2 rounded hover:bg-green-700"
+          >
+            Learn More
+          </button>
+        </div>
+
+        <!-- Card 3 -->
+        <div
+          class="bg-white p-6 rounded-lg shadow hover:shadow-xl transition duration-300"
+        >
+          <h2 class="text-xl font-semibold mb-2">Typography Utilities</h2>
+          <p class="text-gray-600 mb-4">
+            Control text sizes, weights, colors, alignment, and spacing.
+          </p>
+          <button
+            class="bg-green-600 text-white px-4 py-2 rounded hover:bg-green-700"
+          >
+            Learn More
+          </button>
+        </div>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-red-600 text-white p-6 text-center">
+      <p class="text-lg font-medium">© 2026 My Learning Site</p>
+      <p class="text-sm opacity-80">
+        Built with TailwindCSS for educational purposes
+      </p>
+    </footer>
+  </body>
+</html>
